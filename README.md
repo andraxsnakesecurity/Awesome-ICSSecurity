@@ -156,7 +156,17 @@
             Automatak has rebranded as Step Function I/O and is now focused on writing protocol <a href="https://stepfunc.io/products/libraries/" target="_blank">libraries</a> in Rust.
         </td> 
     </tr>
-    <tr>
+        <tr>
+        <td>
+            <a href="https://github.com/suoten/ProtoForge" target="_blank">ProtoForge</a>
+        </td>
+        <td>
+            Open-source (MIT) industrial protocol simulator for security research and testing: virtual PLCs,
+            meters and cameras across 34 protocols (Modbus, Siemens S7, OPC-UA, IEC 104, DNP3, BACnet...)
+            with fault injection, protocol recording/replay and wire-level golden-frame conformance.
+        </td> 
+    </tr>
+<tr>
         <td>
             <a href="https://github.com/SCADACS/PLCinject" target="_blank">PLCinject</a>
         </td>
